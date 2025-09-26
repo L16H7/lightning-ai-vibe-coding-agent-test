@@ -1,0 +1,24 @@
+/* …existing rules… */
+
+.card-hover:hover {
+  transform: translateY(-4px) scale(1.04);
+  box-shadow: 0 6px 14px rgba(0,0,0,0.55);
+}
+
+:root {
+  --hp-full: linear-gradient(90deg, #65d96e 0%, #3ac977 100%);
+  --hp-dmg:  #333;
+}
+
+/* tweak hp bar look */
+.hp-bar {
+  background: var(--hp-dmg);
+  border-radius: 4px;
+  overflow: hidden;
+  height: 10px;           /* ↑ from 8 */
+}
+.hp-bar-fill {
+  height: 100%;
+  background: var(--hp-full);
+  transition: width .25s ease;
+}
